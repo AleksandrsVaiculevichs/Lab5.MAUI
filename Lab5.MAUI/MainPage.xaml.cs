@@ -1,0 +1,36 @@
+﻿using MauiApp2.ViewModels;
+
+namespace Lab5.MAUI
+{
+    public partial class MainPage : ContentPage
+    {
+        private MainPageViewModel _viewModel;
+        
+        public MainPage(MainPageViewModel viewModel)
+        {
+            InitializeComponent();
+            BindingContext = viewModel;
+            _viewModel = viewModel;
+        }
+
+
+        //int count = 0;
+
+        //public MainPage()
+        //{
+        //    InitializeComponent();
+        //}
+
+        //private void OnCounterClicked(object? sender, EventArgs e)
+        //{
+        //    count++;
+
+        //    if (count == 1)
+        //        CounterBtn.Text = $"Clicked {count} time";
+        //    else
+        //        CounterBtn.Text = $"Clicked {count} times";
+
+        //    SemanticScreenReader.Announce(CounterBtn.Text);
+        //}
+    }
+}
